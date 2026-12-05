@@ -1,43 +1,43 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/masthead-light.svg">
-  <img src="./assets/masthead-light.svg" width="100%" alt="Dihan Wang — Embodied intelligence, robotics, perception. VLA, WAM and dexterous manipulation.">
-</picture>
+# Dihan Wang
 
-I work on embodied intelligence, with a current focus on **VLA, WAM, and dexterous manipulation**. My work spans robotics data pipelines, perception tooling, and sensing systems—connecting the data we collect with the actions robots take.
+**Robot learning, from data to control.**
 
-<br>
+I work on embodied intelligence, with interests in **world action models**, **vision-language-action models**, and **dexterous manipulation**. My work connects robot learning with the data and control systems that support it.
 
-## Research & work
+[Selected research](#selected-research) · [Robot systems](#robot-systems)
 
-**01 / Embodied intelligence**  
-Exploring VLA, WAM, and dexterous manipulation, with an interest in how robots connect perception and action in the physical world.
+## Selected research
 
-**02 / Robotics data & pipelines**  
-Working on data collection, scene annotation, and processing workflows for robotics. Building tools that make experiments repeatable and datasets easier to inspect and reuse.  
-[**RoboCOIN — project page ↗**](https://flagopen.github.io/RoboCOIN/)
+### [Language-Forcing](https://arxiv.org/abs/2610.23894)
+*Co-author · arXiv preprint · 2026*
 
-**03 / Non-contact sensing**  
-Developed a millimeter-wave respiratory and heart-rate monitoring system as a graduation project, combining Python signal processing with a Vue/Electron dashboard.
+Semantic alignment for whole-body world action models. Language supervision guides action-conditioned future visual features toward task-relevant changes, with auxiliary components used only during training.
 
-<br>
+[Read the paper →](https://arxiv.org/abs/2610.23894)
 
-## Methods & tools
+### [RoboCOIN](https://arxiv.org/abs/2511.17441)
+*Co-author · arXiv preprint · 2025*
 
-Python · C++ · ROS · Linux  
-OpenCV · PyTorch · Vue · Electron
+An open-source, multi-embodiment dataset for bimanual manipulation, with a pipeline for annotation, quality assessment, and unified data processing.
 
-<br>
+[Read the paper →](https://arxiv.org/abs/2511.17441)
+
+## Robot systems
+
+### [OpenArm end-effector control](https://github.com/PINKCONCRETE/openarm_eepose)
+
+A ROS 2 control prototype for commanding end-effector motion. My public contribution adds tool-frame pose increments, transforms translation into the base frame, composes orientation updates, and connects dual-arm Twist callbacks with control test scripts.
+
+[View the implementation →](https://github.com/PINKCONCRETE/openarm_eepose/commit/d94306f801786a74e4db9db69df1919ede8307d1)
 
 <details>
-<summary>Open-source activity</summary>
-<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg">
-  <img src="./assets/activity-light.svg" width="100%" alt="Public GitHub contributions, shown as an animated calendar.">
-</picture>
+<summary>More engineering</summary>
+
+**[Non-contact sensing](https://github.com/PINKCONCRETE/Millimeter-wave-Respiratory-and-Heart-Rate-Monitoring-Device)**  
+Millimeter-wave signal processing in Python, with a Vue / Electron interface for waveform visualization.
+
 </details>
 
-<br>
-<sub>**DIHAN WANG** &nbsp; / &nbsp; PINKCONCRETE &nbsp; · &nbsp; ROBOTICS &amp; EMBODIED INTELLIGENCE</sub>
+---
+
+**Tools:** Python, C++, PyTorch, ROS / ROS 2, OpenCV, Linux, Git
