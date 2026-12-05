@@ -24,11 +24,7 @@ An open-source, multi-embodiment dataset for bimanual manipulation, with a pipel
 
 ## Robot systems
 
-### [OpenArm end-effector control](https://github.com/PINKCONCRETE/openarm_eepose)
-
-A ROS 2 control prototype for commanding end-effector motion. My public contribution adds tool-frame pose increments, transforms translation into the base frame, composes orientation updates, and connects dual-arm Twist callbacks with control test scripts.
-
-[View the implementation →](https://github.com/PINKCONCRETE/openarm_eepose/commit/d94306f801786a74e4db9db69df1919ede8307d1)
+I reproduced OpenArm's basic control workflow in ROS 2.
 
 <details>
 <summary>More engineering</summary>
